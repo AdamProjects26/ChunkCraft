@@ -44,7 +44,7 @@
 
 ## 🤝 Contributing
 
-ChunkCraft is open-source! Feel free to open an issue for bug reports or feature ideas, or submit a pull request if you'd like to contribute.
+ChunkCraft is open-source! Feel free to open an issue for bug reports or feature ideas. or submit a pull request if you'd like to contribute.
 
 ---
 

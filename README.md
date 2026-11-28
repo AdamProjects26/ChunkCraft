@@ -2,7 +2,7 @@
 
 **ChunkCraft** is an **open-source**, lightweight 3D voxel sandbox game inspired by Minecraft, built for the **Web**. Explore a procedurally generated block world, mine resources, and build freely right in your browser—powered by dynamic chunk meshing and frustum culling.
 
-🌐 **[Play in Browser](https://adamprojects26.github.io/ChunkCraft/)**
+🌐 **[Play in Browser](https://adamprojects26.github.io/ChunkCraft)**
 
 ---
 

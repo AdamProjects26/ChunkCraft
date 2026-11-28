@@ -15,6 +15,10 @@
 * **Block Building & Mining:** Raycast block targeting with left-click breaking, right-click placement, and a 9-slot hotbar.
 * **First-Person Controller:** Smooth WASD movement, sprinting, jumping, AABB collision detection, and a toggleable fly/noclip mode.
 * **Debug Overlay (`F3`):** Real-time display of FPS, player coordinates, current chunk position, and active rendered chunks.
+* **World Management:** Save worlds locally, download them as `.chunkcraft` files, and import them again from the main menu, Saved Worlds page, or by dropping the file onto the menu.
+* **Quit World:** A **Quit World** button in the pause menu and an always-available button in the top-right of the game save your progress and return to Saved Worlds.
+* **Hotbar-First Pickups:** Gathered items fill the 9 hotbar slots first, then the main inventory. If both are full, the item stays on the ground until you make room (and ground drops are saved with the world).
+* **Cleaner UI:** Primary/secondary/danger button styling, a world name + seed badge, and saved-world seed/date details.
 
 ---
 
@@ -32,6 +36,7 @@
 | **F** | Toggle Fly / Noclip mode |
 | **F3** | Toggle Debug HUD |
 | **Esc** | Pause / Release mouse cursor |
+| **Quit World** | Save and return to Saved Worlds |
 
 ---
 

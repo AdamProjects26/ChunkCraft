@@ -19,6 +19,11 @@
 * **Quit World:** A **Quit World** button in the pause menu and an always-available button in the top-right of the game save your progress and return to Saved Worlds.
 * **Hotbar-First Pickups:** Gathered items fill the 9 hotbar slots first, then the main inventory. If both are full, the item stays on the ground until you make room (and ground drops are saved with the world).
 * **Cleaner UI:** Primary/secondary/danger button styling, a world name + seed badge, and saved-world seed/date details.
+* **Pickaxes & Ore Progression:** Seven craftable pickaxes (wood, stone, copper, iron, redstone, gold, diamond) with matching ore, ingot, and gem drops. Cobblestone, stone bricks, furnaces, coal ore, and metal ores need the right tier; mining by hand is much slower.
+* **Working Furnace:** Right-click a placed furnace to open input, fuel, and output slots. Coal, planks, logs, sticks, slabs, and wool fuel it; cook raw meats, metal ores, sand, and cobblestone into useful items. Furnace contents and progress are saved with the world.
+* **Passive Animals:** Sheep, cows, and pigs wander through grassy and sandy chunks. They never attack; left-click them for raw meat, leather, and wool.
+* **Enhanced Pixel Textures:** A richer 256×256 procedural atlas gives blocks, ores, tools, and items clearer detail while keeping the retro voxel look.
+* **Five Languages:** English, Polish, Spanish, German, and French, including the new items, tools, and furnace UI.
 
 ---
 
@@ -30,8 +35,8 @@
 | **Space** | Jump / Ascend (in Fly mode) |
 | **Left Shift** | Sprint / Descend (in Fly mode) |
 | **Mouse** | Look around (Pointer Lock) |
-| **Left Click** | Break block |
-| **Right Click** | Place block |
+| **Left Click** | Break block / attack passive animals |
+| **Right Click** | Place block / open crafting table, chest, or furnace / eat food |
 | **1 – 9 / Scroll** | Select hotbar slot |
 | **F** | Toggle Fly / Noclip mode |
 | **F3** | Toggle Debug HUD |
